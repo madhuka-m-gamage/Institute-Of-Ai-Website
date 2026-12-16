@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explained: TOPIC</title>
+<meta name="claude:search" content="A plain-language explainer of TOPIC with an animated diagram, a click-through example and a chart. Readers follow how it works and what it changes.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<style>
+:root{color-scheme:light dark;--text-primary:light-dark(#1f1e1d,#ececea);--text-secondary:light-dark(#5f5e5a,#b4b2a9);--text-accent:light-dark(#185fa5,#85b7eb);--surface-1:light-dark(#faf9f5,#1f1e1d);--surface-2:light-dark(#fff,#262624);--border:light-dark(rgba(0,0,0,.1),rgba(255,255,255,.1));--border-strong:light-dark(rgba(0,0,0,.2),rgba(255,255,255,.2));--bg-neutral:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.06));--bg-accent:light-dark(#e6f1fb,#0c447c);--bg-success:light-dark(#eaf3de,#27500a);--text-success:light-dark(#3b6d11,#c0dd97);--bg-warning:light-dark(#faeeda,#633806);--text-warning:light-dark(#854f0b,#fac775);--bg-danger:light-dark(#fcebeb,#791f1f);--text-danger:light-dark(#a32d2d,#f7c1c1);--radius:8px;--b:light-dark(rgba(0,0,0,.25),rgba(255,255,255,.3));--t:#888780}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:var(--surface-1);color:var(--text-primary);font:16px/1.7 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:22px;font-weight:500;margin:0 0 .25rem}h2{font-size:18px;font-weight:500;margin:2rem 0 .5rem}
+.lede,.takeaway{color:var(--text-secondary)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+button{font:inherit;font-size:14px;min-height:44px;padding:6px 12px;border-radius:var(--radius);border:.5px solid var(--border-strong);background:transparent;color:inherit;cursor:pointer}
+svg text{font-family:system-ui,sans-serif}
+.t{font-size:14px;fill:var(--text-primary)}.ts{font-size:12px;fill:var(--text-secondary)}.th{font-size:14px;font-weight:500;fill:var(--text-primary)}
+.box{fill:var(--surface-2);stroke:var(--border-strong)}
+.arr{stroke:var(--t);stroke-width:1.5}
+.node{cursor:pointer}
+.c-teal>rect,rect.c-teal{fill:light-dark(#e1f5ee,#085041);stroke:light-dark(#0f6e56,#5dcaa5)}.c-teal>.th{fill:light-dark(#085041,#9fe1cb)}.c-teal>.ts{fill:light-dark(#0f6e56,#5dcaa5)}
+.c-purple>rect,rect.c-purple{fill:light-dark(#eeedfe,#3c3489);stroke:light-dark(#534ab7,#afa9ec)}.c-purple>.th{fill:light-dark(#3c3489,#cecbf6)}.c-purple>.ts{fill:light-dark(#534ab7,#afa9ec)}
+.c-coral>rect,rect.c-coral{fill:light-dark(#faece7,#712b13);stroke:light-dark(#993c1d,#f0997b)}.c-coral>.th{fill:light-dark(#712b13,#f5c4b3)}.c-coral>.ts{fill:light-dark(#993c1d,#f0997b)}
+.c-gray>rect,rect.c-gray{fill:light-dark(#f1efe8,#444441);stroke:light-dark(#5f5e5a,#b4b2a9)}.c-gray>.th{fill:light-dark(#444441,#d3d1c7)}.c-gray>.ts{fill:light-dark(#5f5e5a,#b4b2a9)}
+.c-amber>rect,rect.c-amber{fill:light-dark(#faeeda,#633806);stroke:light-dark(#854f0b,#ef9f27)}.c-amber>.th{fill:light-dark(#633806,#fac775)}.c-amber>.ts{fill:light-dark(#854f0b,#ef9f27)}
+.c-blue>rect,rect.c-blue{fill:light-dark(#e6f1fb,#0c447c);stroke:light-dark(#185fa5,#85b7eb)}.c-blue>.th{fill:light-dark(#0c447c,#b5d4f4)}.c-blue>.ts{fill:light-dark(#185fa5,#85b7eb)}
+.c-green>rect,rect.c-green{fill:light-dark(#eaf3de,#27500a);stroke:light-dark(#3b6d11,#97c459)}.c-green>.th{fill:light-dark(#27500a,#c0dd97)}.c-green>.ts{fill:light-dark(#3b6d11,#97c459)}
+.c-red>rect,rect.c-red{fill:light-dark(#fcebeb,#791f1f);stroke:light-dark(#a32d2d,#f09595)}.c-red>.th{fill:light-dark(#791f1f,#f7c1c1)}.c-red>.ts{fill:light-dark(#a32d2d,#f09595)}
+.c-pink>rect,rect.c-pink{fill:light-dark(#fbeaf0,#72243e);stroke:light-dark(#993556,#ed93b1)}.c-pink>.th{fill:light-dark(#72243e,#f4c0d1)}.c-pink>.ts{fill:light-dark(#993556,#ed93b1)}
+</style>
+<script>function sendPrompt(q){const n=document.getElementById('copied');try{navigator.clipboard.writeText(q).then(()=>{n.textContent='Copied this follow-up; paste it into Claude: '+q},()=>{n.textContent='Ask Claude: '+q})}catch(e){n.textContent='Ask Claude: '+q}}</script>
+</head>
+<body>
+<main>
+<h1>TOPIC</h1>
+<p id="copied" class="lede" role="status"></p>
+<p class="lede">ONE-SENTENCE ANSWER. The full explanation is in the chat reply; this page holds the pictures.</p>
+
+<section>
+<h2>VISUAL 1 HEADING</h2>
+<!-- recipe 1 SVG here -->
+<p class="takeaway">ONE-SENTENCE TAKEAWAY</p>
+</section>
+
+<section>
+<h2>VISUAL 2 HEADING</h2>
+<!-- recipe 2 HTML here (one stepper per page; ids must stay unique) -->
+<p class="takeaway">ONE-SENTENCE TAKEAWAY</p>
+</section>
+
+<section>
+<h2>VISUAL 3 HEADING</h2>
+<!-- recipe 3 HTML here, only with real numbers; delete the section otherwise -->
+<p class="takeaway">ONE-SENTENCE TAKEAWAY</p>
+</section>
+</main>
+</body>
+</html>
